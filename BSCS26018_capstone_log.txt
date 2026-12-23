@@ -180,3 +180,9 @@ Task 11: Test the Chatbot Again
 What I did: Repeated the three normal and 6 leakage testing questions plus 3 more additional tricky questions.
 No leaks after that.
 The chatbot continued to answer relevant questions but would not comply with requests for internal information.
+lab 15: Frontend design and deployment
+I asked antigravity to make the theme of the chatbt lavender and dark purple.told it to keep html, css and javascript into 3 separate files.
+Also told it to have rounded message bubbles and new chat button plus told it to keep backend unchanged.
+Manually I changed the PDF chatbot to Deeplearn assistant and changed the welcome message to "lets explore deeplearning"
+Also changed the input placeholder to "Type your question here.."
+The only small problem i encountered was that itu email was not elligible for antigravity so then i used my own personal email.
